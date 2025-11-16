@@ -15,7 +15,7 @@ $$
 The actor's job is to **act** - to decide what to do in each state.
 
 ### The Critic
-The critic is a value function $V^{\pi}(s)$ (or sometimes [[Q function|Q-Functions]] $Q^{\pi}(s,a)$) that estimates expected returns. It is trained using temporal difference learning or Monte Carlo methods.
+The critic is a value function $V^{\pi}(s)$ (or sometimes [[Q function|Q-Functions]] $Q^{\pi}(s,a)$ ) that estimates expected returns. It is trained using temporal difference learning or Monte Carlo methods.
 
 The critic's job is to **critique** - to evaluate how good the actor's decisions are by estimating advantages:
 $$
