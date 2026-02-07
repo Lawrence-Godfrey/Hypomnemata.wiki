@@ -52,7 +52,7 @@ https://cdn.openai.com/research-covers/language-unsupervised/language_understand
 ![](images/Pasted%20image%2020250406191443.png)
 
  - [[Perplexity|Machine-Learning-&-Data-Science-Performance-Metrics-Perplexity]] score of 18.4.
- - Uses [[Machine-Learning-&-Data-Science-Natural-Language-Processing-Byte-Pair-Encoding]] with 40,000 merges.
+ - Uses [[Machine-Learning-&-Data-Science-Natural-Language-Processing-Tokenisation-Byte-Pair-Encoding]] with 40,000 merges.
  - Uses [[Machine-Learning-&-Data-Science-Supervised-Learning-GELU-Activation]] (Gaussian Error Linear Unit) activation functions for the feedforward network.
  - Uses learned position embeddings instead of the sinusoidal version proposed in [[Research-Paper-Explanations-Transformers-2017---Attention-Is-All-You-Need]].
 ### Impact of Transferred Layers

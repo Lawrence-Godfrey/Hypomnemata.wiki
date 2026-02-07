@@ -1,8 +1,5 @@
-
 # Few-Shot Parameter-Efficient Fine-Tuning is Better and Cheaper than In-Context Learning
-
 https://arxiv.org/pdf/2205.05638
-
 ## Introduction
  - Introduces a new PEFT method called $(IA)^3$ that scales activations by learned vectors, attaining stronger performance while only introducing a relatively tiny amount of new parameters.
  - Also proposes a simple recipe based on the T0 model called T-Few that can be applied to new tasks without task-specific tuning or modifications.

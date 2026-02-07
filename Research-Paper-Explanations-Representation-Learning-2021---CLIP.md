@@ -1,5 +1,4 @@
 https://arxiv.org/abs/2103.00020
-
 ### Problem
 Training image models on a fixed set of object categories isn't scalable. 
 ### Solution
