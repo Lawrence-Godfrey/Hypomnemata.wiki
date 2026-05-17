@@ -7,3 +7,5 @@ Seq2Seq consists of two main components: an encoder and a decoder. The encoder p
 This is a critical part of the Seq2Seq model. The encoder transforms the input sequence into this context vector, which ideally captures its semantic essence. The quality of this vector significantly impacts the model's performance.
 ### Drawbacks
 Since the model had a fixed context vector (hidden state) it decreased in performance on longer contexts. This was largely fixed with the introduction of [[Machine-Learning-&-Data-Science-Architecture-Transformer-Attention]], a mechanism that allows the model to dynamically focus on different parts of the input sequence.
+
+Another significant drawback is [[Machine-Learning-&-Data-Science-Large-Language-Models-Exposure-Bias]], which occurs because the model is trained using teacher forcing but must rely on its own predictions during inference, leading to compounding errors during generation.

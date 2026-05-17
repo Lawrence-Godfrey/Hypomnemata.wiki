@@ -30,7 +30,7 @@ Actor-critic methods solve problems with earlier approaches:
 - **Sample inefficiency**: Requires many episodes to get stable gradients
 - **Slow learning**: High variance means slow convergence
 
-**Actor-critic solution**: Use the critic's value estimates to compute [[advantages|Research-Paper-Explanations-README]], which have much lower variance than raw trajectory returns.
+**Actor-critic solution**: Use the critic's value estimates to compute [[advantages|Machine-Learning-&-Data-Science-README]], which have much lower variance than raw trajectory returns.
 
 ### Problems with Pure Value-Based Methods (DQN, Q-learning)
 - **Can't handle continuous actions**: Must discretize action space

@@ -1,0 +1,19 @@
+Exposure bias is a phenomenon in autoregressive sequence generation models, such as [[Large-Language-Models]] and [[Machine-Learning-&-Data-Science-Natural-Language-Processing-Seq2Seq]] architectures, where there is a discrepancy between how the model is trained and how it is used during inference.
+
+The term was popularised in the context of neural machine translation and sequence generation to describe the compounding errors that occur when a model is forced to rely on its own potentially flawed predictions.
+### The Cause
+During training, autoregressive models are typically trained using a technique called [[Machine-Learning-&-Data-Science-Supervised-Learning-Teacher-Forcing]]. In this approach, the model is provided with the ground truth previous tokens from the training data to predict the next token. This means the model is always conditioned on perfect, error-free history.
+
+However, during inference (generation), the ground truth is not available. The model must instead condition its next prediction on the sequence of tokens it has generated itself up to that point. If the model makes a slight error or generates a token that deviates from the training distribution, it is forced to condition its subsequent predictions on this erroneous history.
+### Consequences
+Because the model has never been exposed to its own mistakes during training, it does not know how to recover from them. This leads to compounding errors: a single suboptimal token choice can push the model's internal state further away from the training distribution, causing subsequent predictions to become increasingly degraded. This is a primary contributor to issues like hallucination, repetition, and loss of coherence in long-form text generation.
+### Mitigation Strategies
+Several approaches have been developed to address exposure bias:
+#### Scheduled Sampling
+Introduced by Bengio et al. (2015), scheduled sampling gradually transitions the model from teacher forcing to using its own predictions during training. Initially, the model uses ground truth tokens, but as training progresses, it increasingly samples from its own previous outputs to condition the next step. This exposes the model to its own mistakes during the training phase.
+#### Sequence-Level Training
+Instead of optimising for token-level cross-entropy loss (which inherently relies on teacher forcing), models can be trained using sequence-level objectives. Techniques from [[Reinforcement-Learning]], such as REINFORCE or Proximal Policy Optimization (PPO), can be used to optimise sequence-level metrics like [[Machine-Learning-&-Data-Science-Natural-Language-Processing-BLEU-Score]] or [[Machine-Learning-&-Data-Science-Natural-Language-Processing-ROUGE-Score]]. This allows the model to explore different generation paths and learn which complete sequences yield the highest reward, rather than just predicting the next token given a perfect history.
+#### Minimum Risk Training
+This approach involves generating multiple candidate sequences during training and calculating a risk (or cost) for each based on a sequence-level metric. The model is then updated to minimise the expected risk, encouraging it to assign higher probabilities to sequences that are globally better, even if they deviate slightly from the exact ground truth path.
+#### Dataset Aggregation
+Techniques inspired by imitation learning, such as DAgger (Dataset Aggregation), involve an iterative process where the model generates sequences, and an oracle (or human annotator) provides the correct next actions (tokens) based on the model's generated history. This augmented data is then added to the training set, explicitly teaching the model how to recover from the specific states it tends to visit.

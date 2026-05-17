@@ -14,7 +14,7 @@ For machine translation, a one-to-many encoder-decoder style architecture can be
 ![](images/Pasted%20image%2020231220120447.png)
 
 ## Training
-During training, the correct/target output is usually fed into the next recurrent block even if the previous output was incorrect. This is known as "teacher forcing" and is used to avoid the error compounding on itself over the time-steps (each step using the previous, incorrect output to produce the next).
+During training, the correct/target output is usually fed into the next recurrent block even if the previous output was incorrect. This is known as [[Machine-Learning-&-Data-Science-Supervised-Learning-Teacher-Forcing]] and is used to avoid the error compounding on itself over the time-steps (each step using the previous, incorrect output to produce the next). However, this creates a discrepancy between training and inference known as [[Machine-Learning-&-Data-Science-Large-Language-Models-Exposure-Bias]].
 ## Loss
 Loss is generally calculated on every output at each time-step, and combined together to get a final loss value. 
 ## Gradient Descent

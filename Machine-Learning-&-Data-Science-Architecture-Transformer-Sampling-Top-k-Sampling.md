@@ -1,0 +1,5 @@
+Top-$k$ sampling is a text generation strategy where the model only considers the $k$ most likely next tokens at each step of the decoding process.
+
+By truncating the long tail of the probability distribution, it prevents the model from selecting highly improbable tokens, significantly reducing the chances of producing nonsensical text compared to unrestricted stochastic sampling. The probabilities of the chosen $k$ tokens are re-normalized so they sum to 1 before the model makes its selection.
+
+While effective at improving generation quality, a limitation of Top-$k$ sampling is that it applies a hard cutoff regardless of the probability distribution's actual shape. This limitation is addressed by more dynamic strategies such as [[Machine-Learning-&-Data-Science-Architecture-Transformer-Sampling-Nucleus-Sampling]] (also known as Top-$p$ sampling).

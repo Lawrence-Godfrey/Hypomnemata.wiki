@@ -51,7 +51,7 @@ $$
 A(s_t, a_t) \approx R_t - V^{\pi}(s_t)
 $$
 
-This gives us an estimate of the [[advantage function|Research-Paper-Explanations-README]], which measures how much better the action was compared to the average. This is the foundation of advantage-based methods and [[actor-critic|Machine-Learning-&-Data-Science-Reinforcement-Learning-Policy-Optimization-Advantage-Estimation-Actor-Critic-Methods]] algorithms.
+This gives us an estimate of the [[advantage function|Machine-Learning-&-Data-Science-README]], which measures how much better the action was compared to the average. This is the foundation of advantage-based methods and [[actor-critic|Machine-Learning-&-Data-Science-Reinforcement-Learning-Policy-Optimization-Advantage-Estimation-Actor-Critic-Methods]] algorithms.
 
 ## Comparison with Other Estimates
 - **Total return** $R(\tau)$ : Includes irrelevant past rewards, higher variance

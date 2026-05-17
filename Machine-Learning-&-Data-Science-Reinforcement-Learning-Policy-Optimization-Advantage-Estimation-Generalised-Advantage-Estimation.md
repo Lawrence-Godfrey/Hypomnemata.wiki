@@ -1,4 +1,4 @@
-**Generalized Advantage Estimation (GAE)** is a method for estimating the [[advantage function|Research-Paper-Explanations-README]] that provides a tunable bias-variance tradeoff. It was introduced by Schulman et al. in 2016 and has become the standard approach for computing advantages in modern policy gradient algorithms like PPO and TRPO.
+**Generalized Advantage Estimation (GAE)** is a method for estimating the [[advantage function|Machine-Learning-&-Data-Science-README]] that provides a tunable bias-variance tradeoff. It was introduced by Schulman et al. in 2016 and has become the standard approach for computing advantages in modern policy gradient algorithms like PPO and TRPO.
 ## The Problem
 When estimating advantages, we face a fundamental tradeoff:
 - **[[Reward-to-go|Machine-Learning-&-Data-Science-Reinforcement-Learning-Policy-Optimization-Advantage-Estimation-Reward-to-Go]]** (Monte Carlo): High variance, no bias. E.g.,$$\hat{A}(s_t, a_t) = \sum_{t'=t}^{T} \gamma^{t'-t} r_{t'} - V(s_t)$$

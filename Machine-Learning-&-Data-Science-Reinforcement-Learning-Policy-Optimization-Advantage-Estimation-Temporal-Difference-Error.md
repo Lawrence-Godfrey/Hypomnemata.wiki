@@ -1,4 +1,4 @@
-The **Temporal Difference (TD) error** is a one-step bootstrapped estimate of the [[advantage function|Research-Paper-Explanations-README]]. It provides a low-variance alternative to [[reward-to-go|Machine-Learning-&-Data-Science-Reinforcement-Learning-Policy-Optimization-Advantage-Estimation-Reward-to-Go]] methods by using the value function to estimate future returns instead of sampling complete trajectories.
+The **Temporal Difference (TD) error** is a one-step bootstrapped estimate of the [[advantage function|Machine-Learning-&-Data-Science-README]]. It provides a low-variance alternative to [[reward-to-go|Machine-Learning-&-Data-Science-Reinforcement-Learning-Policy-Optimization-Advantage-Estimation-Reward-to-Go]] methods by using the value function to estimate future returns instead of sampling complete trajectories.
 
 ## Definition
 The TD error at time step $t$ is defined as:
